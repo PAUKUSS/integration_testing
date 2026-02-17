@@ -16,3 +16,5 @@
 - Автоматическое повторное использование идентификатора между запросами
 
 Все тесты проходят при запуске коллекции.
+<img width="1435" height="1120" alt="image" src="https://github.com/user-attachments/assets/bd2e93ab-b810-4d2d-9bdc-cb13e2ab9db7" />
+<img width="1435" height="1120" alt="image" src="https://github.com/user-attachments/assets/bd2e93ab-b810-4d2d-9bdc-cb13e2ab9db7" />
